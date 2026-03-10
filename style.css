@@ -1,0 +1,216 @@
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titulo{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+table{
+    margin: auto;
+    margin-bottom: 60px;
+    border-collapse: collapse;
+    width: 92.5%;
+    table-layout: fixed;
+}
+
+
+
+
+.num_atmc{
+    text-align: left;
+    padding-left: 5px;
+    font-weight: bold;
+}
+
+h1{
+    margin-top: 0%;
+    margin-bottom: 0%;
+    line-height: 1;
+}
+
+.massa{
+    text-align: center;
+    font-size: 12px;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+
+
+
+
+.nãometais{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color: rgb(179, 214, 106);
+}
+
+.gasesnobres{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color: rgb(111, 174, 223);
+}
+
+.metaisalcalinos{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color: rgb(244, 202, 97);
+}
+
+.metaisalcalino-terrosos{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color:rgb(241, 228, 94);
+}
+
+.semimetais{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color:rgb(113, 196, 186);
+}
+
+.halogênios{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color: rgb(171, 221, 241);
+}
+
+.outrosmetais{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color:rgb(162, 198, 209);
+}
+
+.metaisdetransição{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color:rgb(243, 175, 177);
+}
+
+.lantanídeos{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color:rgb(150, 215, 225);
+}
+
+.actinídios{
+    border: solid 1px;
+    text-align: center;
+    font-size: 17px;
+    padding: 3px 0px 7px 0px;
+    background-color:rgb(201, 170, 199);
+}
+
+.espaço{
+    height: 40px;
+    width: 0px;
+}
+
+
+
+
+.legendaprincipal{
+    display: flex;
+    gap: 130px;
+    font-size: 20px;
+    width: 92.5%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.legenda{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.cor1{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(179, 214, 106);
+    margin-right: 10px;
+}
+
+.cor2{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(111, 174, 223);
+    margin-right: 10px;
+}
+
+.cor3{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(244, 202, 97);
+    margin-right: 10px;
+}
+
+.cor4{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(241, 228, 94);
+    margin-right: 10px;
+}
+
+.cor5{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(113, 196, 186);
+    margin-right: 10px;
+}
+
+.cor6{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(171, 221, 241);
+    margin-right: 10px;
+}
+
+.cor7{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(162, 198, 209);
+    margin-right: 10px;
+}
+
+.cor8{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(243, 175, 177);
+    margin-right: 10px;
+}
+
+.cor9{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(150, 215, 225);
+    margin-right: 10px;
+}
+
+.cor10{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(201, 170, 199);
+    margin-right: 10px;
+}
